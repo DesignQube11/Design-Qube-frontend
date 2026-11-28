@@ -80,7 +80,13 @@ export default function About() {
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.3}>
             <p className={styles.paragraph}>
-              DESIGNQUBE is an Abu Dhabi interior design and contracting company. From concept to completion, we shape functional, considered environments through innovative design and precise execution.
+              DESIGNQUBE is an Abu Dhabi interior design and contracting company. From concept to completion, we shape functional, considered environments through innovative design and precise execution.{" "}
+              Based in Abu Dhabi, we bring interior design, detailed drawings, fit-out, renovation, joinery, MEP and maintenance into coordinated project scopes for homes and commercial spaces.{" "}
+              Our work begins with a site survey and design concepts, followed by material selections, CAD and MEP drawings, project costing, approvals where required, managed execution and final handover.{" "}
+              This gives villa, apartment, office, retail and showroom clients a clear view of decisions and work stages.{" "}
+              Our service scope also covers kitchen renovation, acoustic panels, ceilings and partitions, flooring, smart home systems, landscape works and annual maintenance contracts.{" "}
+              We consider layouts, finishes, lighting and building services together so key details can be coordinated before work begins.{" "}
+              Our aim is practical, lasting spaces supported by craftsmanship, timely delivery and ongoing care.
             </p>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.4}>
