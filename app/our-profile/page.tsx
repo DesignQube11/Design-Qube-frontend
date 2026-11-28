@@ -1,5 +1,38 @@
+import type { Metadata } from "next";
 import { FaDownload, FaFilePdf } from "react-icons/fa";
+import { site } from "../../lib/site";
 import styles from "./OurProfile.module.css";
+
+const profileDescription =
+  "Download the DesignQube company profile to learn about its interior design, fit-out and contracting services in Abu Dhabi, UAE.";
+
+export const metadata: Metadata = {
+  title: "Company Profile",
+  description: profileDescription,
+  alternates: {
+    canonical: `${site.url}/our-profile`,
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_AE",
+    siteName: site.name,
+    url: `${site.url}/our-profile`,
+    title: "Company Profile | DesignQube",
+    description: profileDescription,
+    images: [
+      {
+        url: site.image,
+        alt: "Completed Abu Dhabi villa interior by DesignQube",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Company Profile | DesignQube",
+    description: profileDescription,
+    images: [site.image],
+  },
+};
 
 export default function OurProfilePage() {
   return (

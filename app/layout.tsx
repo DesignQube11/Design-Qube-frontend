@@ -5,6 +5,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ScrollToTop from "../components/ScrollToTop";
 import FloatingWhatsApp from "../components/FloatingWhatsApp";
+import { site } from "../lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -17,11 +18,49 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DesignQube | Interiors & Contracting in Abu Dhabi",
-  description:
-    "DesignQube delivers interior fit-out, contracting, renovation, joinery, MEP and maintenance services in Abu Dhabi, UAE.",
+  metadataBase: new URL(site.url),
+  title: {
+    default: site.title,
+    template: "%s | DesignQube",
+  },
+  description: site.description,
+  applicationName: site.name,
+  alternates: {
+    canonical: site.url,
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_AE",
+    siteName: site.name,
+    url: site.url,
+    title: site.title,
+    description: site.description,
+    images: [
+      {
+        url: site.image,
+        alt: "Completed Abu Dhabi villa interior by DesignQube",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: site.title,
+    description: site.description,
+    images: [site.image],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   icons: {
-    icon: "/brand-mark.svg",
+    icon: site.logo,
   },
 };
 
